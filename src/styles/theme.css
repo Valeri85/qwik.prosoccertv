@@ -1,0 +1,104 @@
+:root {
+	color-scheme: light dark;
+
+	--color-white: hsl(0 0% 100%);
+	--color-black: hsl(0 0% 0%);
+	--color-lightcyan: hsl(180, 100%, 94%);
+
+	--color-gray-1: hsl(0, 0%, 85%);
+	--color-gray-2: hsl(0, 0%, 80%);
+	--color-gray-3: hsl(0, 0%, 75%);
+	--color-gray-4: hsl(0, 0%, 70%);
+	--color-gray-5: hsl(0, 0%, 65%);
+
+	--color-primary: hsl(90, 94%, 28%);
+
+	--color-text: var(--color-black);
+	--color-text-inverse: var(--color-white);
+
+	--color-links: var(--color-black);
+	--color-links-inverse: var(--color-white);
+
+	--color-buttons: var(--color-black);
+	--color-buttons-inverse: var(--color-white);
+
+	--color-border: var(--color-black);
+	--color-border-inverse: var(--color-gray-1);
+
+	--color-burger: var(--color-white);
+
+	--color-icons: var(--color-black);
+	--color-icons-inverse: var(--color-white);
+
+	--color-hover-buttons: var(--color-white);
+
+	--bg-transparent: transparent;
+	--bg-body: var(--color-white);
+	--bg-header: var(--color-primary);
+	--bg-skip-link: var(--color-white);
+	--bg-navs: var(--color-white);
+	--bg-nav-primary: var(--color-white);
+	--bg-nav-secondary: linear-gradient(
+		to bottom,
+		var(--color-gray-1) 0%,
+		var(--color-gray-2) 50%,
+		var(--color-gray-3) 55%,
+		var(--color-gray-4) 60%,
+		var(--color-gray-5) 100%
+	);
+	--bg-match-odd: var(--color-lightcyan);
+	--bg-cell-primary: var(--color-primary);
+	--bg-country-tv: var(--color-lightcyan);
+	--bg-modal-backdrop: hsl(90 100% 12% / 0.9);
+	--bg-footer: var(--color-primary);
+	--bg-subscribe: var(--color-white);
+
+	--bg-hover-nav-link: var(--color-primary);
+	--bg-hover-match: var(--color-primary);
+	--bg-hover-links: var(--color-primary);
+	--bg--hover-subscribe: var(--color-black);
+
+	@media (--OSlight) {
+		color-scheme: light;
+	}
+
+	@media (--OSdark) {
+		color-scheme: dark;
+
+		--color-gray-1: hsl(0, 0%, 45%);
+		--color-gray-2: hsl(0, 0%, 40%);
+		--color-gray-3: hsl(0, 0%, 35%);
+		--color-gray-4: hsl(0, 0%, 30%);
+		--color-gray-5: hsl(0, 0%, 25%);
+		--color-primary: hsl(90, 100%, 12%);
+
+		--color-text: var(--color-text-inverse);
+		--color-links: var(--color-links-inverse);
+		--color-buttons: var(--color-buttons-inverse);
+		--color-border: var(--color-border-inverse);
+		--color-icons: var(--color-icons-inverse);
+
+		--color-hover-buttons: var(--color-black);
+
+		--bg-skip-link: var(--color-gray-5);
+		--bg-navs: var(--color-gray-5);
+		--bg-nav-primary: var(--color-gray-5);
+		--bg-match-odd: var(--color-gray-5);
+		--bg-country-tv: var(--color-gray-5);
+		--bg-subscribe: var(--color-black);
+
+		--bg--hover-subscribe: var(--color-white);
+	}
+}
+
+body {
+	color: var(--color-text);
+}
+
+a {
+	color: var(--color-links);
+}
+
+button {
+	color: var(--color-buttons);
+}

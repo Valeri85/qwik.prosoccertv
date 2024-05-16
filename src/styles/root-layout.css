@@ -1,0 +1,67 @@
+html {
+	scroll-padding-block-start: var(--spacer-1000);
+}
+
+body {
+	--_site-width: 90%;
+	--_header-height: min-content;
+	--_main-height: 1fr;
+	--_footer-height: min-content;
+
+	container: body / inline-size;
+	display: grid;
+	grid:
+		'header' var(--_header-height)
+		'main' var(--_main-height)
+		'footer' var(--_footer-height);
+}
+
+main {
+	--_breadCrumbs-width: auto;
+	--_breadCrumbs-height: min-content;
+	--_pageTitle-width: auto;
+	--_pageTitle-height: min-content;
+	--_calendar-width: 1fr;
+	--_calendar-height: min-content;
+	--_content-width: 1fr;
+	--_content-height: 1fr;
+	--_aside-width: 0.25fr;
+
+	grid-area: main;
+	display: grid;
+	grid:
+		'breadCrumbs' var(--_breadCrumbs-height)
+		'pageTitle' var(--_pageTitle-height)
+		'calendar' var(--_calendar-height)
+		'content' var(--_content-height)
+		/ var(--_content-width);
+	padding: var(--spacer-0) var(--spacer-0) var(--spacer-100) var(--spacer-0);
+
+	@container body (inline-size >= 768px) {
+		grid:
+			'breadCrumbs pageTitle aside' var(--_breadCrumbs-height)
+			'calendar calendar aside' var(--_calendar-height)
+			'content content aside' var(--_content-height)
+			/ var(--_breadCrumbs-width) var(--_content-width) var(--_aside-width);
+		inline-size: calc(var(--_site-width) - var(--spacer-150));
+		margin-inline: var(--spacer-auto);
+	}
+
+	@supports not (container: size) {
+		@media (--tablet) {
+			grid:
+				'breadCrumbs pageTitle aside' var(--_breadCrumbs-height)
+				'calendar calendar aside' var(--_calendar-height)
+				'content content aside' var(--_content-height)
+				/ var(--_breadCrumbs-width) var(--_content-width) var(--_aside-width);
+			inline-size: calc(var(--_site-width) - var(--spacer-150));
+			margin-inline: var(--spacer-auto);
+		}
+	}
+
+	.pageTitle {
+		grid-area: pageTitle;
+		align-self: center;
+		text-align: center;
+	}
+}

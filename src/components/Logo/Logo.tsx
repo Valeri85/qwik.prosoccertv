@@ -1,0 +1,9 @@
+import { component$, useStylesScoped$ } from '@builder.io/qwik';
+import { Link } from '@builder.io/qwik-city';
+import styles from './Logo.css?inline';
+
+export const Logo = component$(() => {
+	const { scopeId } = useStylesScoped$(styles);
+
+	return <Link class={['logo', scopeId]} href='/' aria-label='Go to home page'></Link>;
+});

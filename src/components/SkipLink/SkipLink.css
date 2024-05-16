@@ -1,0 +1,17 @@
+.skip-link {
+	position: absolute;
+	inset: var(--spacer-100) var(--spacer-auto) var(--spacer-auto) var(--spacer-100);
+	padding: var(--spacer-050);
+	background-color: var(--bg-skip-link);
+	border: var(--size-01) solid var(--color-border);
+	border-radius: var(--border-radius-5);
+	color: var(--color-links);
+	translate: var(--spacer-0) -150%;
+	transition: translate var(--animation-time-250) ease-in-out var(--animation-delay-1000);
+	z-index: var(--layer-skip-link);
+
+	&:focus-visible {
+		translate: var(--spacer-0);
+		transition: translate var(--animation-time-250);
+	}
+}
