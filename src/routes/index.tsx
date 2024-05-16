@@ -1,7 +1,11 @@
-import { component$ } from '@builder.io/qwik';
+import { component$, useStylesScoped$ } from '@builder.io/qwik';
 import type { DocumentHead } from '@builder.io/qwik-city';
 
-export default component$(() => 'Welcome to Qwik');
+export default component$(() => {
+	useStylesScoped$('./index.css');
+
+	return <p>Welcome to Qwik home page</p>;
+});
 
 export const head: DocumentHead = {
 	title: 'Welcome to Qwik',

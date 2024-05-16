@@ -1,0 +1,268 @@
+.section {
+	grid-area: content;
+	padding-block-start: var(--spacer-100);
+
+	@container body (inline-size >= 1024px) {
+		padding-inline: var(--spacer-075);
+	}
+
+	@supports not (container: size) {
+		@media (--desktop) {
+			padding-inline: var(--spacer-075);
+		}
+	}
+}
+
+.table {
+	min-inline-size: 100%;
+}
+
+/* Match start */
+.match {
+	--_country: 0.25fr;
+	--_league: 0.25fr;
+	--_teams: 1fr;
+	--_padding-cell: var(--spacer-025);
+
+	position: relative;
+	display: grid;
+	grid:
+		'country league league' min-content
+		'time home home' min-content
+		'time away away' min-content
+		'links links links' min-content
+		/ var(--_country) var(--_league) var(--_teams);
+	row-gap: var(--spacer-050);
+	place-content: center;
+	padding: var(--spacer-025) var(--spacer-0) var(--spacer-025) var(--spacer-0);
+	border: var(--border-size-0);
+	border-block-end: var(--size-01) solid var(--color-border);
+	border-radius: var(--border-radius-5);
+	transition:
+		background-color var(--animation-time-250) ease-out,
+		color var(--animation-time-250) ease-out;
+
+	@container body (inline-size >= 480px) {
+		--_country: 0.25fr;
+		--_league: 0.25fr;
+		--_teams: 0.75fr;
+		--_links: 0.5fr;
+
+		grid:
+			'country league league league' min-content
+			'time home home links' min-content
+			'time away away links' min-content
+			/ var(--_country) var(--_league) var(--_teams) var(--_links);
+	}
+
+	@supports not (container: size) {
+		@media (--phablet) {
+			--_country: 0.25fr;
+			--_league: 0.25fr;
+			--_teams: 0.75fr;
+			--_links: 0.5fr;
+
+			grid:
+				'country league league league' min-content
+				'time home home links' min-content
+				'time away away links' min-content
+				/ var(--_country) var(--_league) var(--_teams) var(--_links);
+		}
+	}
+
+	@container body (inline-size >= 1280px) {
+		--_country: 0.15fr;
+		--_league: 0.75fr;
+		--_time: 0.25fr;
+		--_home: 0.75fr;
+		--_away: 1fr;
+		--_links: 1fr;
+
+		grid:
+			'country league time home away links' min-content
+			/ var(--_country) var(--_league) var(--_time) var(--_home) var(--_away) var(--_links);
+		padding: var(--spacer-050);
+	}
+
+	@supports not (container: size) {
+		@media (--desktop) {
+			--_country: 0.15fr;
+			--_league: 0.75fr;
+			--_time: 0.25fr;
+			--_home: 0.75fr;
+			--_away: 1fr;
+			--_links: 1fr;
+
+			grid:
+				'country league time home away links' min-content
+				/ var(--_country) var(--_league) var(--_time) var(--_home) var(--_away) var(--_links);
+			padding: var(--spacer-050);
+		}
+	}
+}
+
+@media (--mouse) {
+	.match:has([aria-label='Go to match details page']:hover, [aria-label='Go to match details page']:focus-visible) {
+		background-color: var(--bg-hover-match);
+		color: var(--color-text-inverse);
+		--color-border: var(--color-border-inverse);
+		--color-links: var(--color-links-inverse);
+		--color-buttons: var(--color-buttons-inverse);
+	}
+
+	.match:has([aria-label='Go to match details page']:active) {
+		outline: var(--border-size-2) solid var(--color-border-inverse);
+		outline-offset: calc(-1 * var(--spacer-030));
+	}
+}
+
+@media (--touch) {
+	.match:has([aria-label='Go to match details page']:focus-visible) {
+		background-color: var(--bg-hover-match);
+		color: var(--color-text-inverse);
+		--color-border: var(--color-border-inverse);
+		--color-links: var(--color-links-inverse);
+		--color-buttons: var(--color-buttons-inverse);
+	}
+
+	.match:has([aria-label='Go to match details page']:active) {
+		outline: var(--border-size-2) solid var(--color-border);
+		outline-offset: calc(-1 * var(--spacer-030));
+	}
+}
+
+.match:nth-child(odd) {
+	background-color: var(--bg-match-odd);
+}
+
+.match:last-of-type {
+	border-block-end: var(--border-size-0);
+}
+
+.cell {
+	padding: var(--_padding-cell);
+}
+
+.country {
+	grid-area: country;
+	display: grid;
+	place-content: center;
+	padding: var(--_padding-cell);
+	background-color: var(--bg-cell-primary);
+	border-start-start-radius: var(--border-radius-5);
+	border-end-start-radius: var(--border-radius-5);
+	border-block-end: var(--border-size-1) solid var(--color-border);
+
+	@container body (inline-size >= 1280px) {
+		border-block-end: unset;
+		border-inline-end: var(--border-size-1) solid var(--color-border);
+		border-start-start-radius: unset;
+		border-end-start-radius: unset;
+		border-radius: unset;
+		background-color: unset;
+	}
+
+	@supports not (container: size) {
+		@media (--desktop) {
+			border-block-end: unset;
+			border-inline-end: var(--border-size-1) solid var(--color-border);
+			border-start-start-radius: unset;
+			border-end-start-radius: unset;
+			border-radius: unset;
+			background-color: unset;
+		}
+	}
+}
+
+.league {
+	grid-area: league;
+	background-color: var(--bg-cell-primary);
+	border-start-end-radius: var(--border-radius-5);
+	border-end-end-radius: var(--border-radius-5);
+	border-block-end: var(--border-size-1) solid var(--color-border);
+	color: var(--color-links-inverse);
+
+	@container body (inline-size >= 1280px) {
+		display: grid;
+		place-content: center;
+		background-color: unset;
+		border-block-end: unset;
+		border-start-end-radius: unset;
+		border-radius: unset;
+		color: var(--color-links);
+	}
+
+	@supports not (container: size) {
+		@media (--desktop) {
+			display: grid;
+			place-content: center;
+			background-color: unset;
+			border-start-end-radius: unset;
+			border-end-end-radius: unset;
+			border-radius: unset;
+			color: var(--color-links);
+		}
+	}
+}
+
+.time {
+	grid-area: time;
+	display: grid;
+	place-content: center;
+	padding: var(--_padding-cell);
+	border-inline-end: var(--size-01) solid var(--color-border);
+
+	@container body (inline-size >= 1280px) {
+		border-inline: var(--size-01) solid var(--color-border);
+	}
+
+	@supports not (container: size) {
+		@media (--desktop) {
+			border-inline: var(--size-01) solid var(--color-border);
+		}
+	}
+}
+
+.home {
+	grid-area: home;
+}
+
+.away {
+	grid-area: away;
+}
+
+:where(.home, .away) {
+	display: flex;
+}
+
+.figure {
+	display: flex;
+	align-items: center;
+	gap: var(--spacer-050);
+}
+
+.links {
+	grid-area: links;
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--spacer-050);
+	padding: var(--_padding-cell);
+
+	@container body (inline-size >= 1280px) {
+		margin-inline-start: var(--spacer-auto);
+	}
+
+	@supports not (container: size) {
+		@media (--desktop) {
+			margin-inline-start: var(--spacer-auto);
+		}
+	}
+}
+/* Match end */
+
+/* Coutry Flag start */
+.img {
+	inline-size: auto;
+	block-size: auto;
+}
+/* Country Flag end */

@@ -1,0 +1,24 @@
+.logo {
+	display: inline-block;
+	max-inline-size: var(--size-10);
+
+	@container body (inline-size >= 280px) {
+		max-inline-size: fit-content;
+	}
+
+	@supports not (container: size) {
+		@media (--watch) {
+			max-inline-size: fit-content;
+		}
+	}
+
+	@container body (inline-size >= 768px) {
+		grid-area: logo;
+	}
+
+	@supports not (container: size) {
+		@media (--tablet) {
+			grid-area: logo;
+		}
+	}
+}
