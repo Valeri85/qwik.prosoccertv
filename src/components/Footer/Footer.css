@@ -98,8 +98,9 @@
 		margin-block-end: var(--spacer-025);
 	}
 
-	a {
+	.link {
 		color: var(--color-links-inverse);
+		padding: var(--spacer-050);
 	}
 
 	.subscription {
