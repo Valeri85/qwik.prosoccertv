@@ -17,19 +17,29 @@ export const Footer = component$(() => {
 				<nav>
 					<ul role='list'>
 						<li>
-							<Link href='/'>Home</Link>
+							<Link class={['link', scopeId]} href='/'>
+								Home
+							</Link>
 						</li>
 						<li>
-							<Link href='#'>Features</Link>
+							<Link class={['link', scopeId]} href='#'>
+								Features
+							</Link>
 						</li>
 						<li>
-							<Link href='#'>Pricing</Link>
+							<Link class={['link', scopeId]} href='#'>
+								Pricing
+							</Link>
 						</li>
 						<li>
-							<Link href='#'>FAQs</Link>
+							<Link class={['link', scopeId]} href='#'>
+								FAQs
+							</Link>
 						</li>
 						<li>
-							<Link href='/about'>About</Link>
+							<Link class={['link', scopeId]} href='#'>
+								About
+							</Link>
 						</li>
 					</ul>
 				</nav>
@@ -43,19 +53,29 @@ export const Footer = component$(() => {
 				<nav>
 					<ul role='list'>
 						<li>
-							<Link href='/'>Home</Link>
+							<Link class={['link', scopeId]} href='/'>
+								Home
+							</Link>
 						</li>
 						<li>
-							<Link href='#'>Features</Link>
+							<Link class={['link', scopeId]} href='#'>
+								Features
+							</Link>
 						</li>
 						<li>
-							<Link href='#'>Pricing</Link>
+							<Link class={['link', scopeId]} href='#'>
+								Pricing
+							</Link>
 						</li>
 						<li>
-							<Link href='#'>FAQs</Link>
+							<Link class={['link', scopeId]} href='#'>
+								FAQs
+							</Link>
 						</li>
 						<li>
-							<Link href='/about'>About</Link>
+							<Link class={['link', scopeId]} href='#'>
+								About
+							</Link>
 						</li>
 					</ul>
 				</nav>
@@ -69,19 +89,29 @@ export const Footer = component$(() => {
 				<nav>
 					<ul role='list'>
 						<li>
-							<Link href='/'>Home</Link>
+							<Link class={['link', scopeId]} href='/'>
+								Home
+							</Link>
 						</li>
 						<li>
-							<Link href='#'>Features</Link>
+							<Link class={['link', scopeId]} href='#'>
+								Features
+							</Link>
 						</li>
 						<li>
-							<Link href='#'>Pricing</Link>
+							<Link class={['link', scopeId]} href='#'>
+								Pricing
+							</Link>
 						</li>
 						<li>
-							<Link href='#'>FAQs</Link>
+							<Link class={['link', scopeId]} href='#'>
+								FAQs
+							</Link>
 						</li>
 						<li>
-							<Link href='/about'>About</Link>
+							<Link class={['link', scopeId]} href='#'>
+								About
+							</Link>
 						</li>
 					</ul>
 				</nav>
@@ -121,17 +151,17 @@ export const Footer = component$(() => {
 				</p>
 				<ul class='icons' role='list'>
 					<li class='icon'>
-						<Link href='#' aria-label='Facebook'>
+						<Link href='#' class={['link', scopeId]} aria-label='Facebook'>
 							{/* <FacebookIcon /> */}
 						</Link>
 					</li>
 					<li class='icon'>
-						<Link href='#' aria-label='Twitter'>
+						<Link href='#' class={['link', scopeId]} aria-label='Twitter'>
 							{/* <TwitterIcon /> */}
 						</Link>
 					</li>
 					<li class='icon'>
-						<Link href='#' aria-label='Instagram'>
+						<Link href='#' class={['link', scopeId]} aria-label='Instagram'>
 							{/* <InstagramIcon /> */}
 						</Link>
 					</li>
