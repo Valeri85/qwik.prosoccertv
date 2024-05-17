@@ -6,10 +6,8 @@ export const SkipLink = component$(() => {
 	const { scopeId } = useStylesScoped$(styles);
 
 	return (
-		<div>
-			<Link class={['skip-link', scopeId]} href='#main-content'>
-				Skip to main content
-			</Link>
-		</div>
+		<Link class={['skip-link', scopeId]} href='#main-content'>
+			Skip to main content
+		</Link>
 	);
 });

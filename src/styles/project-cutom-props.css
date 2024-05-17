@@ -1,0 +1,6 @@
+:root {
+	--layer-hamburger: var(--layer-10);
+	--layer-skip-link: var(--layer-9);
+	--layer-header: var(--layer-8);
+	--layer-links: var(--layer-7);
+}
