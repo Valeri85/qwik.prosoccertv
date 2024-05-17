@@ -1,9 +1,8 @@
-import { component$, Slot, useStyles$ } from '@builder.io/qwik';
+import { component$, Slot } from '@builder.io/qwik';
 import type { RequestHandler } from '@builder.io/qwik-city';
 // import { routeLoader$ } from '@builder.io/qwik-city';
 import { Footer } from '~/components/Footer/Footer';
 import { Header } from '~/components/Header/Header';
-import styles from './layout.css?inline';
 
 export const onGet: RequestHandler = async ({ cacheControl }) => {
 	// Control caching for this request for best performance and to reduce hosting costs:
@@ -22,16 +21,12 @@ export const onGet: RequestHandler = async ({ cacheControl }) => {
 // 	};
 // });
 
-export default component$(() => {
-	useStyles$(styles);
-
-	return (
-		<>
-			<Header />
-			<main id='main-content'>
-				<Slot />
-			</main>
-			<Footer />
-		</>
-	);
-});
+export default component$(() => (
+	<>
+		<Header />
+		<main id='main-content'>
+			<Slot />
+		</main>
+		<Footer />
+	</>
+));
