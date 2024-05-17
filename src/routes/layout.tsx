@@ -1,6 +1,7 @@
 import { component$, Slot, useStyles$ } from '@builder.io/qwik';
 import type { RequestHandler } from '@builder.io/qwik-city';
 // import { routeLoader$ } from '@builder.io/qwik-city';
+import { Footer } from '~/components/Footer/Footer';
 import { Header } from '~/components/Header/Header';
 import styles from './layout.css?inline';
 
@@ -30,7 +31,7 @@ export default component$(() => {
 			<main id='main-content'>
 				<Slot />
 			</main>
-			{/* <Footer /> */}
+			<Footer />
 		</>
 	);
 });

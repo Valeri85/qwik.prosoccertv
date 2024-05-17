@@ -1,6 +1,7 @@
-@layer custom-properties, animations, theme, reset, utils, typography, root-layout;
+@layer custom-props, project-custom-props, animations, theme, reset, utils, typography, root-layout;
 
-@import 'custom-properties.css' layer(custom-properties);
+@import 'custom-props.css' layer(custom-props);
+@import 'project-custom-props.css' layer(project-custom-props);
 /* @import 'medias.css' layer(medias); */
 @import 'animations.css' layer(animations);
 @import 'theme.css' layer(theme);

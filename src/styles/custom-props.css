@@ -198,11 +198,6 @@
 	--layer-9: 9;
 	--layer-10: 10;
 
-	--layer-hamburger: var(--layer-10);
-	--layer-skip-link: var(--layer-9);
-	--layer-header: var(--layer-8);
-	--layer-links: var(--layer-7);
-
 	--ratio-square: 1;
 	--ratio-landscape: 4/3;
 	--ratio-portrait: 3/4;
