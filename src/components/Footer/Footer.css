@@ -99,7 +99,7 @@
 	}
 
 	.link {
-		color: var(--color-links-inverse);
+		color: var(--color-link-inverse);
 		padding: var(--spacer-050);
 	}
 
@@ -170,7 +170,7 @@
 			background-color: var(--bg-subscribe);
 			border: var(--border-size-0);
 			border-radius: var(--border-radius-5);
-			color: var(--color-buttons);
+			color: var(--color-button);
 			transition:
 				background-color var(--animation-time-250) ease-out,
 				color var(--animation-time-250) ease-out;
@@ -188,7 +188,7 @@
 
 		@media (--mouse) {
 			.fieldset button:is(:hover, :focus-visible) {
-				background-color: var(--bg--hover-subscribe);
+				background-color: var(--bg-hover-subscribe);
 				color: var(--color-hover-buttons);
 			}
 
@@ -200,7 +200,7 @@
 
 		@media (--touch) {
 			.fieldset button:focus-visible {
-				background-color: var(--bg--hover-subscribe);
+				background-color: var(--bg-hover-subscribe);
 				color: var(--color-hover-buttons);
 			}
 		}

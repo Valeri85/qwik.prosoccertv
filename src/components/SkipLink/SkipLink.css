@@ -5,7 +5,7 @@
 	background-color: var(--bg-skip-link);
 	border: var(--size-01) solid var(--color-border);
 	border-radius: var(--border-radius-5);
-	color: var(--color-links);
+	color: var(--color-link);
 	translate: var(--spacer-0) -150%;
 	transition: translate var(--animation-time-250) ease-in-out var(--animation-delay-1000);
 	z-index: var(--layer-skip-link);

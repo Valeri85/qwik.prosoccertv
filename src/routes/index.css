@@ -106,8 +106,8 @@
 		background-color: var(--bg-hover-match);
 		color: var(--color-text-inverse);
 		--color-border: var(--color-border-inverse);
-		--color-links: var(--color-links-inverse);
-		--color-buttons: var(--color-buttons-inverse);
+		--color-link: var(--color-link-inverse);
+		--color-button: var(--color-button-inverse);
 	}
 
 	.match:has([aria-label='Go to match details page']:active) {
@@ -121,8 +121,8 @@
 		background-color: var(--bg-hover-match);
 		color: var(--color-text-inverse);
 		--color-border: var(--color-border-inverse);
-		--color-links: var(--color-links-inverse);
-		--color-buttons: var(--color-buttons-inverse);
+		--color-link: var(--color-link-inverse);
+		--color-button: var(--color-button-inverse);
 	}
 
 	.match:has([aria-label='Go to match details page']:active) {
@@ -180,7 +180,7 @@
 	border-start-end-radius: var(--border-radius-5);
 	border-end-end-radius: var(--border-radius-5);
 	border-block-end: var(--border-size-1) solid var(--color-border);
-	color: var(--color-links-inverse);
+	color: var(--color-link-inverse);
 
 	@container body (inline-size >= 1280px) {
 		display: grid;
@@ -189,7 +189,7 @@
 		border-block-end: unset;
 		border-start-end-radius: unset;
 		border-radius: unset;
-		color: var(--color-links);
+		color: var(--color-link);
 	}
 
 	@supports not (container: size) {
@@ -200,7 +200,7 @@
 			border-start-end-radius: unset;
 			border-end-end-radius: unset;
 			border-radius: unset;
-			color: var(--color-links);
+			color: var(--color-link);
 		}
 	}
 }

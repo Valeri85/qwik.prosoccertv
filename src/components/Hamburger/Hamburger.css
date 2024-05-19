@@ -1,0 +1,24 @@
+.hamburger {
+	position: absolute;
+	inset: var(--_header-padding) var(--_header-padding) var(--spacer-auto) var(--spacer-auto);
+	inline-size: var(--size-35);
+	background-color: var(--bg-transparent);
+	border-radius: var(--border-radius-5);
+	border: var(--border-size-1) solid var(--color-border-inverse);
+	aspect-ratio: var(--ratio-square);
+	z-index: var(--layer-hamburger);
+
+	@container body (inline-size >= 768px) {
+		display: none;
+	}
+
+	@supports not (container: size) {
+		@media (--tablet) {
+			display: none;
+		}
+	}
+
+	.icon {
+		fill: var(--color-burger);
+	}
+}

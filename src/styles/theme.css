@@ -16,19 +16,19 @@
 	--color-text: var(--color-black);
 	--color-text-inverse: var(--color-white);
 
-	--color-links: var(--color-black);
-	--color-links-inverse: var(--color-white);
+	--color-link: var(--color-black);
+	--color-link-inverse: var(--color-white);
 
-	--color-buttons: var(--color-black);
-	--color-buttons-inverse: var(--color-white);
+	--color-button: var(--color-black);
+	--color-button-inverse: var(--color-white);
 
 	--color-border: var(--color-black);
 	--color-border-inverse: var(--color-gray-1);
 
 	--color-burger: var(--color-white);
 
-	--color-icons: var(--color-black);
-	--color-icons-inverse: var(--color-white);
+	--color-icon: var(--color-black);
+	--color-icon-inverse: var(--color-white);
 
 	--color-hover-buttons: var(--color-white);
 
@@ -56,7 +56,7 @@
 	--bg-hover-nav-link: var(--color-primary);
 	--bg-hover-match: var(--color-primary);
 	--bg-hover-links: var(--color-primary);
-	--bg--hover-subscribe: var(--color-black);
+	--bg-hover-subscribe: var(--color-black);
 
 	@media (--OSlight) {
 		color-scheme: light;
@@ -73,10 +73,10 @@
 		--color-primary: hsl(90, 100%, 12%);
 
 		--color-text: var(--color-text-inverse);
-		--color-links: var(--color-links-inverse);
-		--color-buttons: var(--color-buttons-inverse);
+		--color-link: var(--color-link-inverse);
+		--color-button: var(--color-button-inverse);
 		--color-border: var(--color-border-inverse);
-		--color-icons: var(--color-icons-inverse);
+		--color-icon: var(--color-icon-inverse);
 
 		--color-hover-buttons: var(--color-black);
 
@@ -87,7 +87,7 @@
 		--bg-country-tv: var(--color-gray-5);
 		--bg-subscribe: var(--color-black);
 
-		--bg--hover-subscribe: var(--color-white);
+		--bg-hover-subscribe: var(--color-white);
 	}
 }
 
@@ -96,9 +96,9 @@ body {
 }
 
 a {
-	color: var(--color-links);
+	color: var(--color-link);
 }
 
 button {
-	color: var(--color-buttons);
+	color: var(--color-button);
 }
