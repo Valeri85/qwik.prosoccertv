@@ -1,5 +1,6 @@
 import { component$, useStylesScoped$ } from '@builder.io/qwik';
 import { Link } from '@builder.io/qwik-city';
+import { FacebookIcon, InstagramIcon, TwitterIcon } from '../Icons/Icons';
 import { Section } from '../Section/Section';
 import styles from './Footer.css?inline';
 
@@ -152,17 +153,17 @@ export const Footer = component$(() => {
 				<ul class='icons' role='list'>
 					<li class='icon'>
 						<Link href='#' class={['link', scopeId]} aria-label='Facebook'>
-							{/* <FacebookIcon /> */}
+							<FacebookIcon />
 						</Link>
 					</li>
 					<li class='icon'>
 						<Link href='#' class={['link', scopeId]} aria-label='Twitter'>
-							{/* <TwitterIcon /> */}
+							<TwitterIcon />
 						</Link>
 					</li>
 					<li class='icon'>
 						<Link href='#' class={['link', scopeId]} aria-label='Instagram'>
-							{/* <InstagramIcon /> */}
+							<InstagramIcon />
 						</Link>
 					</li>
 				</ul>

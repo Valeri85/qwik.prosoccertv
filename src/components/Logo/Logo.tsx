@@ -8,7 +8,7 @@ export const Logo = component$(() => {
 
 	return (
 		<Link class={['logo', scopeId]} href='/' aria-label='Go to home page'>
-			<SiteLogo alt='Site logo' />
+			<SiteLogo alt='Site logo' loading='eager' />
 		</Link>
 	);
 });

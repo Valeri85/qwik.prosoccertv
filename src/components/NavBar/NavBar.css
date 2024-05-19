@@ -1,0 +1,180 @@
+.navigations {
+	--_nav-animations-time: var(--animation-delay-250);
+
+	inline-size: 50%;
+	block-size: 100vh;
+	block-size: 100dvh;
+	block-size: 100svh;
+	padding-block-start: var(--spacer-300);
+	border: var(--border-size-0);
+	animation: navigation-slide-out var(--_nav-animations-time) ease-out;
+
+	.close {
+		position: absolute;
+		inset: var(--spacer-050) var(--spacer-050) var(--spacer-auto) var(--spacer-auto);
+		padding: var(--spacer-025) var(--spacer-075);
+		border-radius: var(--border-radius-round);
+	}
+
+	@container body (inline-size >= 768px) {
+		position: static;
+		display: flex;
+		flex-direction: column-reverse;
+		inline-size: 100%;
+		block-size: var(--spacer-auto);
+		padding-block-start: var(--spacer-0);
+		background-color: inherit;
+		translate: unset;
+		opacity: var(--opacity-1);
+		animation: unset;
+
+		.close {
+			display: none;
+		}
+	}
+
+	@supports not (container: size) {
+		@media (--tablet) {
+			position: static;
+			display: flex;
+			flex-direction: column-reverse;
+			inline-size: 100%;
+			block-size: var(--spacer-auto);
+			padding-block-start: var(--spacer-0);
+			background-color: inherit;
+			translate: unset;
+			opacity: var(--opacity-1);
+			animation: unset;
+
+			.close {
+				display: none;
+			}
+		}
+	}
+
+	&:popover-open {
+		animation: navigation-slide-in var(--_nav-animations-time) ease-out;
+	}
+
+	&:popover-open::backdrop {
+		opacity: var(--opacity-0);
+		background-color: var(--bg-modal-backdrop);
+		filter: brightness(15%);
+		animation: backdrop-fade-in var(--_nav-animations-time) ease-out forwards;
+	}
+}
+
+/* nav start */
+@container body (inline-size >= 768px) {
+	.primary-nav {
+		background-color: var(--bg-nav-primary);
+		border-radius: var(--border-radius-5) var(--border-radius-0) var(--border-radius-0) var(--border-radius-0);
+	}
+
+	.secondary-nav {
+		margin-inline-start: var(--spacer-auto);
+		background-image: var(--bg-nav-secondary);
+		font-size: var(--font-size-14px);
+		border-radius: var(--border-radius-5) var(--border-radius-5) var(--border-radius-0) var(--border-radius-0);
+	}
+
+	.nav-menu {
+		display: flex;
+		align-items: center;
+	}
+}
+
+@supports not (container: size) {
+	@media (--tablet) {
+		.primary-nav {
+			background-color: var(--bg-nav-primary);
+			border-radius: var(--border-radius-5) var(--border-radius-0) var(--border-radius-0) var(--border-radius-0);
+		}
+
+		.secondary-nav {
+			margin-inline-start: var(--spacer-auto);
+			background-image: var(--bg-nav-secondary);
+			font-size: var(--font-size-14px);
+			border-radius: var(--border-radius-5) var(--border-radius-5) var(--border-radius-0) var(--border-radius-0);
+		}
+
+		.nav-menu {
+			display: flex;
+			align-items: center;
+		}
+	}
+}
+/* nav end */
+
+/* nav item start */
+.nav-item {
+	border-block-end: var(--border-size-1) solid var(--color-border);
+
+	&:first-child {
+		border-block-start: var(--border-size-1) solid var(--color-border);
+	}
+
+	.nav-link {
+		display: flex;
+		align-items: center;
+		gap: var(--spacer-050);
+		padding: var(--spacer-075);
+		block-size: 100%;
+		text-transform: capitalize;
+		text-align: left;
+		transition:
+			background-color var(--_nav-animations-time) ease-out,
+			color var(--_nav-animations-time) ease-out;
+
+		@media (--mouse) {
+			&:is(:hover, :focus-visible, [aria-current='page']) {
+				background-color: var(--bg-hover-nav-link);
+				color: var(--color-link-inverse);
+			}
+
+			&:active {
+				outline: var(--border-size-2) solid var(--color-border);
+				outline-offset: calc(-1 * var(--spacer-030));
+			}
+		}
+
+		@media (--touch) {
+			&:is(:focus-visible, [aria-current='page']) {
+				background-color: var(--bg-hover-nav-link);
+				color: var(--color-link-inverse);
+			}
+
+			&:active {
+				outline: var(--border-size-2) solid var(--color-border);
+				outline-offset: calc(-1 * var(--spacer-030));
+			}
+		}
+	}
+
+	.icon {
+		padding: var(--spacer-025);
+		border: var(--border-size-1) solid var(--color-gray-5);
+		border-radius: var(--border-radius-10);
+		background-color: var(--color-gray-5);
+		fill: var(--color-icon);
+	}
+
+	@container body (inline-size >= 768px) {
+		border-block: 0;
+
+		&:first-child {
+			border-block-start: 0;
+		}
+	}
+
+	@supports not (container: size) {
+		@media (--tablet) {
+			border-block: 0;
+
+			&:first-child {
+				border-block-start: 0;
+			}
+		}
+	}
+}
+/* nav item end */
