@@ -1,0 +1,142 @@
+.link {
+	position: absolute;
+	inset: var(--spacer-0);
+}
+
+.bet365,
+.channels {
+	position: relative;
+	display: flex;
+	align-items: center;
+	gap: var(--spacer-025);
+	padding: var(--spacer-025) var(--spacer-050);
+	z-index: var(--layer-links);
+	transition:
+		background-color var(--animation-time-250) ease-out,
+		color var(--animation-time-250) ease-out;
+
+	@container body (inline-size >= 1280px) {
+		position: relative;
+		padding: var(--spacer-025) var(--spacer-050);
+		border: var(--border-size-1) solid var(--color-border);
+		border-radius: var(--border-radius-5);
+		z-index: var(--layer-links);
+		transition:
+			background-color var(--animation-time-250) ease-out,
+			color var(--animation-time-250) ease-out;
+	}
+
+	@supports not (container: size) {
+		@media (--desktop) {
+			position: relative;
+			padding: var(--spacer-025) var(--spacer-050);
+			border: var(--border-size-1) solid var(--color-border);
+			border-radius: var(--border-radius-5);
+			z-index: var(--layer-links);
+			transition:
+				background-color var(--animation-time-250) ease-out,
+				color var(--animation-time-250) ease-out;
+		}
+	}
+}
+
+.channels {
+	background-color: var(--bg-transparent);
+}
+
+@media (--mouse) {
+	.bet365:is(:hover, :focus-visible) {
+		background-color: var(--bg-hover-links);
+		color: var(--color-links-inverse);
+		border-color: var(--color-border-inverse);
+	}
+
+	.bet365:active {
+		outline: var(--border-size-2) solid var(--color-border-inverse);
+		outline-offset: calc(-1 * var(--spacer-030));
+	}
+}
+
+@media (--touch) {
+	.bet365:focus-visible {
+		background-color: var(--bg-hover-links);
+		color: var(--color-links-inverse);
+		border-color: var(--color-border-inverse);
+	}
+
+	.bet365:active {
+		outline: var(--border-size-2) solid var(--color-border-inverse);
+		outline-offset: calc(-1 * var(--spacer-030));
+	}
+}
+
+@media (--mouse) {
+	.channels:is(:hover, :focus-visible) {
+		background-color: var(--bg-hover-links);
+		color: var(--color-buttons-inverse);
+		border-color: var(--color-border-inverse);
+	}
+
+	.channels:active {
+		outline: var(--border-size-2) solid var(--color-border-inverse);
+		outline-offset: calc(-1 * var(--spacer-030));
+	}
+}
+
+@media (--touch) {
+	.channels:focus-visible {
+		background-color: var(--bg-hover-links);
+		color: var(--color-buttons-inverse);
+		border-color: var(--color-border-inverse);
+	}
+
+	.channels:active {
+		outline: var(--border-size-2) solid var(--color-border-inverse);
+		outline-offset: calc(-1 * var(--spacer-030));
+	}
+}
+
+.tvIcon,
+.tvWithPlay {
+	inline-size: var(--size-15);
+	fill: var(--color-icon);
+	aspect-ratio: var(--ratio-square);
+}
+
+/* Match TVs start */
+.countries {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	flex-wrap: wrap;
+}
+
+.country {
+	padding-block: var(--spacer-050);
+	border-block-end: var(--border-size-1) solid var(--color-border);
+}
+
+.tvTitle {
+	padding: var(--spacer-050);
+	background-color: var(--bg-country-tv);
+	border-radius: var(--border-radius-5);
+}
+/* Match TVs end */
+
+/* Tv start */
+.tv {
+	display: flex;
+	align-items: center;
+	padding-block: var(--spacer-025);
+
+	.img {
+		inline-size: auto;
+		block-size: auto;
+	}
+
+	.tvName {
+		display: inline-block;
+		padding: var(--spacer-050);
+	}
+}
+/* Tv end */

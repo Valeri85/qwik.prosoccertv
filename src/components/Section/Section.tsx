@@ -1,10 +1,10 @@
 import { Slot, component$ } from '@builder.io/qwik';
 import type { SectionProps } from './Section.types';
 
-export const Section = component$(({ title, titleId, sectionClass, titleClass, srTitle }: SectionProps) => (
-	<section class={sectionClass} aria-labelledby={`${titleId}-title`}>
-		<h2 id={`${titleId}-title`} class={[titleClass, `${srTitle ? 'sr-only' : ''}`]}>
-			{title}
+export const Section = component$((props: SectionProps) => (
+	<section class={props.sectionClass} aria-labelledby={`${props.titleId}-title`}>
+		<h2 id={`${props.titleId}-title`} class={[props.titleClass, `${props.srTitle ? 'sr-only' : ''}`]}>
+			{props.title}
 		</h2>
 		<Slot />
 	</section>

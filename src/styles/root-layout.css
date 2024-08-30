@@ -59,7 +59,7 @@ main {
 		}
 	}
 
-	.pageTitle {
+	.page-title {
 		grid-area: pageTitle;
 		align-self: center;
 		text-align: center;

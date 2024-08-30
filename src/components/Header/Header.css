@@ -1,5 +1,5 @@
 .header {
-	--_header-padding: var(--spacer-100);
+	--_header-padding: var(--spacer-050);
 
 	grid-area: header;
 	position: sticky;

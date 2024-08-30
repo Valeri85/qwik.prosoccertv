@@ -1,0 +1,190 @@
+.section {
+	--_middle-height: min-content;
+	--_moreDetails-height: min-content;
+	--_home-width: 1fr;
+	--_scores-width: 1fr;
+	--_away-width: 1fr;
+
+	grid-area: content;
+	display: grid;
+	grid:
+		'home middle away' var(--_middle-height)
+		'moreDetails moreDetails moreDetails' var(--_moreDetails-height)
+		/ var(--_home-width) var(--_scores-width) var(--_away-width);
+	place-items: start center;
+	padding: var(--spacer-100);
+	row-gap: var(--spacer-050);
+	border: var(--border-size-1) solid var(--color-border);
+	border-radius: var(--border-radius-5);
+}
+
+:where(.home, .away) {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: var(--spacer-050);
+
+	.img {
+		inline-size: var(--size-25);
+		aspect-ratio: var(--ratio-square);
+
+		@container body (inline-size >= 320px) {
+			inline-size: var(--size-35);
+		}
+
+		@supports not (container: size) {
+			@media (--phone) {
+				inline-size: var(--size-35);
+			}
+		}
+	}
+
+	.team {
+		display: none;
+		text-align: center;
+
+		@container body (inline-size >= 320px) {
+			display: block;
+		}
+
+		@supports not (container: size) {
+			@media (--phone) {
+				display: block;
+			}
+		}
+	}
+
+	.shortCode {
+		@container body (inline-size >= 320px) {
+			display: none;
+		}
+
+		@supports not (container: size) {
+			@media (--phone) {
+				display: none;
+			}
+		}
+	}
+}
+
+.home {
+	grid-area: home;
+}
+
+.middle {
+	grid-area: middle;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: var(--spacer-050);
+	font-size: var(--font-size-14px);
+	text-align: center;
+}
+
+:where(.scores, .matchTime) {
+	font-size: var(--font-size-scores);
+}
+
+.away {
+	grid-area: away;
+}
+
+/* Match details more start */
+.moreDetails {
+	grid-area: moreDetails;
+	place-self: start;
+	display: flex;
+	justify-content: flex-start;
+	flex-wrap: wrap;
+	gap: var(--spacer-100);
+	inline-size: 100%;
+	padding-block: var(--spacer-050);
+	font-size: var(--font-size-14px);
+	border-block: var(--border-size-1) solid var(--color-border);
+
+	@container body (inline-size >= 768px) {
+		justify-content: space-around;
+	}
+
+	@supports not (container: size) {
+		@media (--tablet) {
+			justify-content: space-around;
+		}
+	}
+
+	.moreDetail {
+		display: grid;
+		column-gap: var(--spacer-050);
+	}
+
+	.leagueDetails {
+		grid:
+			'icon league round'
+			'icon country country';
+
+		@container body (inline-size >= 768px) {
+			grid:
+				'icon league'
+				'icon round'
+				'icon country country';
+		}
+
+		@supports not (container: size) {
+			@media (--tablet) {
+				grid:
+					'icon league'
+					'icon round'
+					'icon country country';
+			}
+		}
+
+		.league {
+			grid-area: league;
+		}
+
+		.round {
+			grid-area: round;
+		}
+	}
+
+	.timeDetails {
+		grid:
+			'icon shortTime'
+			'icon fullDate';
+
+		.shortTime {
+			grid-area: shortTime;
+		}
+
+		.fullDate {
+			grid-area: fullDate;
+		}
+	}
+
+	.locationDetails {
+		grid:
+			'icon stadium'
+			'icon city';
+	}
+
+	.icons {
+		grid-area: icon;
+		place-self: center;
+		inline-size: var(--size-15);
+		block-size: var(--size-15);
+		fill: var(--color-icon);
+
+		@container body (inline-size >= 768px) {
+			inline-size: var(--size-2);
+			block-size: var(--size-2);
+		}
+
+		@supports not (container: size) {
+			@media (--tablet) {
+				inline-size: var(--size-2);
+				block-size: var(--size-2);
+			}
+		}
+	}
+}
+/* Match details more end */

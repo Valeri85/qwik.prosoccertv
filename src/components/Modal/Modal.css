@@ -1,0 +1,123 @@
+.modal {
+	inset: 0;
+	margin: auto;
+	padding: var(--spacer-100);
+	inline-size: 100%;
+	border: var(--border-size-1) solid var(--color-border);
+	border-radius: var(--border-radius-5);
+
+	@container body (inline-size >= 1024px) {
+		inline-size: 70%;
+	}
+
+	.contentHeader {
+		display: flex;
+		align-items: center;
+		justify-content: space-evenly;
+	}
+
+	:where(.home, .away) {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: var(--spacer-050);
+
+		.img {
+			inline-size: var(--size-25);
+			aspect-ratio: var(--ratio-square);
+
+			@container body (inline-size >= 320px) {
+				inline-size: var(--size-35);
+			}
+
+			@supports not (container: size) {
+				@media (--phone) {
+					inline-size: var(--size-35);
+				}
+			}
+		}
+
+		.team {
+			display: none;
+			text-align: center;
+
+			@container body (inline-size >= 320px) {
+				display: block;
+			}
+
+			@supports not (container: size) {
+				@media (--phone) {
+					display: block;
+				}
+			}
+		}
+
+		.shortCode {
+			@container body (inline-size >= 320px) {
+				display: none;
+			}
+
+			@supports not (container: size) {
+				@media (--phone) {
+					display: none;
+				}
+			}
+		}
+	}
+
+	:where(.scores, .matchTime) {
+		font-size: var(--font-size-scores);
+	}
+
+	.details {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+		gap: var(--spacer-100);
+		padding: var(--spacer-100);
+		margin-block-start: var(--spacer-100);
+		border-block: var(--border-size-1) solid var(--color-border);
+
+		.detail {
+			display: grid;
+			grid:
+				'icon title'
+				'icon detailContent'
+				/ auto 1fr;
+			gap: var(--spacer-050);
+			place-items: start;
+
+			.icons {
+				grid-area: icon;
+				place-self: center start;
+				inline-size: var(--size-25);
+				padding: var(--spacer-050);
+				border: var(--border-size-1) solid var(--color-gray-5);
+				border-radius: var(--border-radius-10);
+				background-color: var(--color-gray-5);
+				fill: var(--color-icon);
+				stroke: var(--color-icon);
+			}
+
+			.title {
+				grid-area: title;
+				text-transform: capitalize;
+			}
+
+			.detailContent {
+				grid-area: detailContent;
+			}
+		}
+	}
+}
+
+.modal::backdrop {
+	background-color: var(--bg-modal-backdrop);
+	filter: brightness(15%);
+}
+
+.close {
+	position: sticky;
+	inset: var(--spacer-0) var(--spacer-auto) var(--spacer-auto) 100%;
+	padding: var(--spacer-035) var(--spacer-075);
+	border-radius: var(--border-radius-round);
+}

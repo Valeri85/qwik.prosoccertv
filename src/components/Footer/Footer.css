@@ -8,7 +8,7 @@
 	--_section-gap: var(--spacer-050);
 
 	grid-area: footer;
-	padding: var(--spacer-100);
+	padding: var(--spacer-100) var(--spacer-050);
 	background-color: var(--bg-footer);
 	color: var(--color-text-inverse);
 	text-align: center;
@@ -93,7 +93,7 @@
 		}
 	}
 
-	.sectionTitle {
+	.section-title {
 		font-size: var(--font-size-19px);
 		margin-block-end: var(--spacer-025);
 	}
@@ -211,7 +211,7 @@
 		}
 	}
 
-	.subFooter {
+	.sub-footer {
 		display: flex;
 		flex-direction: column-reverse;
 		justify-content: center;
@@ -280,26 +280,26 @@
 }
 
 @container body (inline-size >= 480px) {
-	.sectionOne {
+	.section-one {
 		grid-area: sectionOne;
 	}
-	.sectionTwo {
+	.section-two {
 		grid-area: sectionTwo;
 	}
-	.sectionThree {
+	.section-three {
 		grid-area: sectionThree;
 	}
 }
 
 @supports not (container: size) {
 	@media (--phablet) {
-		.sectionOne {
+		.section-one {
 			grid-area: sectionOne;
 		}
-		.sectionTwo {
+		.section-two {
 			grid-area: sectionTwo;
 		}
-		.sectionThree {
+		.section-three {
 			grid-area: sectionThree;
 		}
 	}

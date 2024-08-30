@@ -4,7 +4,7 @@ import { NAVIGATIONS_ID } from '../NavBar/NavBar.constants';
 import styles from './Hamburger.css?inline';
 import type { HamburgerProps } from './Hamburger.types';
 
-export const Hamburger = component$<HamburgerProps>(({ expanded, clickHandler }) => {
+export const Hamburger = component$<HamburgerProps>(props => {
 	const { scopeId } = useStylesScoped$(styles);
 
 	return (
@@ -13,10 +13,10 @@ export const Hamburger = component$<HamburgerProps>(({ expanded, clickHandler })
 			type='button'
 			aria-label='Navigation'
 			aria-controls={NAVIGATIONS_ID}
-			aria-expanded={expanded.value}
+			aria-expanded={props.expanded}
 			popovertarget={NAVIGATIONS_ID}
 			popovertargetaction='show'
-			onClick$={clickHandler}
+			onClick$={props.clickHandler}
 		>
 			<svg class='icon' viewBox='0 0 100 100' width='25' aria-hidden='true' focusable='false'>
 				<rect class='line top' width='80' height='10' x='10' y='25' rx='5'></rect>

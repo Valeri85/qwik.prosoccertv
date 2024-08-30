@@ -1,4 +1,9 @@
 :root {
+	--font-family-primary: system-ui, sans-serif;
+
+	--font-size-body: clamp(var(--font-size-14px), 0.88rem + 0.1333vw, var(--font-size-16px));
+	--font-size-scores: clamp(var(--font-size-14px), 0.7321rem + 0.9524vw, var(--font-size-30px));
+
 	--layer-hamburger: var(--layer-10);
 	--layer-skip-link: var(--layer-9);
 	--layer-header: var(--layer-8);

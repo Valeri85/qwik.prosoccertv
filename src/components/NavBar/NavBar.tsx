@@ -13,7 +13,7 @@ export const NavBar = component$(() => {
 
 	return (
 		<>
-			<Hamburger expanded={expanded} clickHandler={clickHandler} />
+			<Hamburger expanded={expanded.value} clickHandler={clickHandler} />
 			<div class='navigations' id={NAVIGATIONS_ID} popover='auto'>
 				<Button
 					class={['close', scopeId]}

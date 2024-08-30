@@ -1,6 +1,4 @@
 :root {
-	--font-family-primary: system-ui, sans-serif;
-
 	--font-size-12px: 0.75rem;
 	--font-size-13px: 0.8125rem;
 	--font-size-14px: 0.875rem;
@@ -20,9 +18,6 @@
 	--font-size-28px: 1.75rem;
 	--font-size-29px: 1.8125rem;
 	--font-size-30px: 1.875rem;
-
-	--font-size-body: clamp(var(--font-size-14px), 0.8393rem + 0.2381vw, var(--font-size-18px));
-	--font-size-scores: clamp(var(--font-size-14px), 0.7321rem + 0.9524vw, var(--font-size-30px));
 }
 
 *,

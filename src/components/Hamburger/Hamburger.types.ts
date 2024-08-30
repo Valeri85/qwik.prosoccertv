@@ -1,6 +1,6 @@
-import type { QRL, Signal } from '@builder.io/qwik';
+import type { PropFunction } from '@builder.io/qwik';
 
 export type HamburgerProps = {
-	expanded: Signal<boolean>;
-	clickHandler: QRL<() => boolean>;
+	expanded: boolean;
+	clickHandler: PropFunction<() => boolean>;
 };

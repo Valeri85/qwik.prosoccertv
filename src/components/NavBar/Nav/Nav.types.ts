@@ -1,14 +1,13 @@
 import type { JSXOutput } from '@builder.io/qwik';
-
-type ClassName = string | string[] | undefined;
+import type { ClassType } from '~/types';
 
 export type NavProps = {
 	menuList: { id: number; label: string; url: string }[];
-	navClass?: ClassName;
-	navMenuClass: ClassName;
-	navItemClass: ClassName;
-	navLinkClass: ClassName;
-	navIconClass: ClassName;
+	navClass?: ClassType;
+	navMenuClass: ClassType;
+	navItemClass: ClassType;
+	navLinkClass: ClassType;
+	navIconClass: ClassType;
 	navIcon: JSXOutput;
 	navAriaLabel?: string | undefined;
 };

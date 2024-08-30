@@ -1,0 +1,32 @@
+.countries {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	flex-wrap: wrap;
+}
+
+.country {
+	padding-block: var(--spacer-050);
+	border-block-end: var(--border-size-1) solid var(--color-border);
+}
+
+.country-title {
+	padding: var(--spacer-050);
+	background-color: var(--bg-country-tv);
+	border-radius: var(--border-radius-5);
+}
+
+.tv {
+	display: flex;
+	align-items: center;
+	padding-block: var(--spacer-025);
+
+	.icon {
+		fill: var(--color-text);
+	}
+
+	.tv-name {
+		display: inline-block;
+		padding: var(--spacer-025);
+	}
+}

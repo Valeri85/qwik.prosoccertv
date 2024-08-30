@@ -12,8 +12,8 @@ export const Footer = component$(() => {
 			<Section
 				title='Section one'
 				titleId='section-one'
-				sectionClass={['sectionOne', scopeId]}
-				titleClass={['sectionTitle', scopeId]}
+				sectionClass={['section-one', scopeId]}
+				titleClass={['section-title', scopeId]}
 			>
 				<nav>
 					<ul role='list'>
@@ -48,8 +48,8 @@ export const Footer = component$(() => {
 			<Section
 				title='Section two'
 				titleId='section-two'
-				sectionClass={['sectionTwo', scopeId]}
-				titleClass={['sectionTitle', scopeId]}
+				sectionClass={['section-two', scopeId]}
+				titleClass={['section-title', scopeId]}
 			>
 				<nav>
 					<ul role='list'>
@@ -84,8 +84,8 @@ export const Footer = component$(() => {
 			<Section
 				title='Section three'
 				titleId='section-three'
-				sectionClass={['sectionThree', scopeId]}
-				titleClass={['sectionTitle', scopeId]}
+				sectionClass={['section-three', scopeId]}
+				titleClass={['section-title', scopeId]}
 			>
 				<nav>
 					<ul role='list'>
@@ -121,7 +121,7 @@ export const Footer = component$(() => {
 				title='Subscribe to Our Newsletter'
 				titleId='subscribe'
 				sectionClass={['subscription', scopeId]}
-				titleClass={['sectionTitle', scopeId]}
+				titleClass={['section-title', scopeId]}
 			>
 				<form>
 					<fieldset class='fieldset'>
@@ -145,7 +145,7 @@ export const Footer = component$(() => {
 					</fieldset>
 				</form>
 			</Section>
-			<Section title='Follow us' titleId='social-icons' sectionClass={['subFooter', scopeId]} srTitle>
+			<Section title='Follow us' titleId='social-icons' sectionClass={['sub-footer', scopeId]} srTitle>
 				<p>
 					&copy; 2024 Prosoccer TV, inc.
 					<span class='rights'> All rights reserved.</span>
